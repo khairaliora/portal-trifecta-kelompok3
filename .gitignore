@@ -1,0 +1,5 @@
+# File sumber CAD/Blender tidak diperlukan oleh halaman web
+*.fbx
+*.blend
+*.blend1
+*.zip
